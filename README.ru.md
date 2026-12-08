@@ -4,15 +4,27 @@
 
 Фронтенд-разработчик. В основном работаю с React и TypeScript.
 
-Разрабатываю веб-приложения с управлением состоянием, API, локальным хранением данных, автоматическими тестами и CI. В 2026 году закончил курс «Фронтенд-разработчик» в Яндекс Практикуме, после чего продолжаю работать над собственными и open-source проектами.
+Сейчас прохожу стажировку в PointPulse, развиваю собственные проекты и участвую в open-source проектах.
+
+Имею опыт работы с API, управлением состоянием, локальным хранением данных, автоматизированным тестированием и CI. В 2026 году закончил курс "Фронтенд-разработчик" в Яндекс Практикуме.
 
 ## Стек
 
 **Фронтенд:** React, TypeScript, JavaScript, HTML, CSS, SCSS  
 **Состояние и маршрутизация:** Redux Toolkit, React Router  
-**Инструменты:** Vite, Webpack, Git, GitHub Actions  
+**Инструменты:** Vite, Webpack, Git, GitHub Actions, GitLab, Docker  
 **Тестирование:** Vitest, Jest, React Testing Library, Playwright  
 **Другое:** Storybook
+
+## Опыт
+
+### Стажёр-фронтенд-разработчик — [PointPulse](https://pointpulse.ru/)
+
+Ноябрь 2026 — настоящее время
+
+Работаю в команде над ControlSpace, платформой для управления проектами и анализа работы команд.
+
+Исправляю дефекты интерфейса на React и TypeScript, устраняю расхождения с макетами Figma, уточняю требования у тестировщика, проверяю изменения в Docker и нескольких браузерах, отправляю merge requests в GitLab на ревью.
 
 ## Основные проекты
 
@@ -36,9 +48,9 @@ Mobile-first приложение на React и TypeScript для сохране
 
 ### [Portfolio Website](https://github.com/alexeydev42/alexeydev42.github.io)
 
-Мой личный сайт-портфолио на React и TypeScript. В нём есть адаптивная вёрстка, английская и русская версии, просмотр проектов и сертификатов, отдельные состояния для клавиатуры и touch-устройств, автоматические UI-тесты, аналитика и доработки accessibility.
+Мой личный сайт-портфолио на React, TypeScript и React Router. Включает адаптивный двуязычный интерфейс, отдельную страницу с подробным описанием PhraseCue, раздел профессионального опыта, просмотр проектов и сертификатов, поддержку доступности, автоматические UI-тесты и аналитику.
 
-[Демо](https://alexeydev42.com/) · [v1.1.0](https://github.com/alexeydev42/alexeydev42.github.io/releases/tag/v1.1.0)
+[Демо](https://alexeydev42.com/) · [v1.2.0](https://github.com/alexeydev42/alexeydev42.github.io/releases/tag/v1.2.0)
 
 ### [Stellar Burgers](https://github.com/alexeydev42/stellar-burgers)
 
@@ -55,6 +67,6 @@ React/TypeScript-приложение с авторизацией, защищё�
 
 ## Сейчас
 
-Ищу работу во фронтенд-разработке и продолжаю работать над собственными и open-source проектами.
+Открыт к предложениям по работе во frontend-разработке.
 
 [Email](mailto:alexey.dev42@gmail.com) · [Telegram](https://t.me/alexeydev42) · [LinkedIn](https://www.linkedin.com/in/alexeydev42/)
