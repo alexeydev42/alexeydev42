@@ -4,15 +4,27 @@ English | [Русский](./README.ru.md)
 
 Frontend developer working mainly with React and TypeScript.
 
-I build web applications with state management, API integrations, local persistence, automated testing and CI. In 2026 I completed the Yandex Practicum Frontend Developer program and since then have been working on personal and open-source projects.
+Currently doing a frontend development internship at PointPulse, developing personal projects and contributing to open-source projects.
+
+I have experience with API integration, state management, local data persistence, automated testing and CI. In 2026, I completed the Yandex Practicum Frontend Developer program.
 
 ## Tech stack
 
 **Frontend:** React, TypeScript, JavaScript, HTML, CSS, SCSS  
 **State and routing:** Redux Toolkit, React Router  
-**Tooling:** Vite, Webpack, Git, GitHub Actions  
+**Tooling:** Vite, Webpack, Git, GitHub Actions, GitLab, Docker  
 **Testing:** Vitest, Jest, React Testing Library, Playwright  
 **Other:** Storybook
+
+## Experience
+
+### Frontend Developer Intern — [PointPulse](https://pointpulse.ru/)
+
+November 2026 – Present
+
+Working on ControlSpace, a platform for project management and team analytics, as part of an existing development team.
+
+I fix UI bugs using React and TypeScript, resolve discrepancies between the interface and Figma designs, clarify requirements with QA, verify changes in Docker and across browsers, and submit merge requests in GitLab for code review.
 
 ## Selected projects
 
@@ -36,9 +48,9 @@ After the team project, I continued developing the fork independently, adding re
 
 ### [Portfolio Website](https://github.com/alexeydev42/alexeydev42.github.io)
 
-My personal portfolio website built with React and TypeScript. It includes responsive layouts, English and Russian versions, project and certificate previews, keyboard and touch interaction states, automated UI tests, analytics and accessibility improvements.
+My personal portfolio website built with React, TypeScript and React Router. It includes responsive bilingual layouts, a dedicated PhraseCue case study, an experience section, project and certificate previews, accessible interactions, automated UI tests and analytics.
 
-[Live demo](https://alexeydev42.com/) · [v1.1.0](https://github.com/alexeydev42/alexeydev42.github.io/releases/tag/v1.1.0)
+[Live demo](https://alexeydev42.com/) · [v1.2.0](https://github.com/alexeydev42/alexeydev42.github.io/releases/tag/v1.2.0)
 
 ### [Stellar Burgers](https://github.com/alexeydev42/stellar-burgers)
 
@@ -55,6 +67,6 @@ I contribute to open-source projects. It gives me experience working with unfami
 
 ## Currently
 
-Looking for a frontend development role and continuing to work on personal and open-source projects.
+Open to frontend development opportunities.
 
 [Email](mailto:alexey.dev42@gmail.com) · [Telegram](https://t.me/alexeydev42) · [LinkedIn](https://www.linkedin.com/in/alexeydev42/)
